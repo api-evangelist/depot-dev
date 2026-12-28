@@ -66,19 +66,20 @@
 
 Depot is a fast container-image build and remote cache service. It runs Docker builds and GitHub Actions jobs on managed, single-tenant cloud compute with persistent BuildKit cache, and exposes Depot Cache as a remote cache backend for tools like Bazel, Go, Turborepo, Gradle, and sccache. Depot is programmable through a public API at api.depot.dev built on Connect (multiprotocol gRPC, gRPC-Web, and HTTP/JSON) for managing projects, tokens, and builds, plus the depot CLI.
 
-**Areas:** Container Builds · Docker · BuildKit · Remote Cache · CI/CD · GitHub Actions · Developer Tools
+**Areas:** Container Builds · Docker · Build Kit · Remote Cache · CI/CD · GitHub Actions · Developer Tools
 
 ## Depot on APIs.io
 
 Everything profiled for Depot is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/depot-dev/](https://apis.io/providers/depot-dev/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (6)
 
 - [Depot GitHub Actions Runners](https://apis.io/apis/depot-dev/depot-dev-github-actions-runners/) — Managed, single-tenant GitHub Actions runners selected via runner labels (e.g. depot-ubuntu-24.04, depot-ubuntu-24.04-arm) across Intel, Arm/Graviton4,…
 - [Depot Cache](https://apis.io/apis/depot-dev/depot-dev-cache/) — Depot Cache is a remote build cache backend that plugs into tools supporting remote caching (GitHub Actions, Bazel, Go, Turborepo, Gradle, Pants, sccache).…
 - [Depot BuildKitService API](https://apis.io/apis/depot-dev/depot-dev-buildkitservice-api/) — Acquire a low-level BuildKit machine connection (depot.buildkit.v1.BuildKitService).
 - [Depot BuildService API](https://apis.io/apis/depot-dev/depot-dev-buildservice-api/) — Register, finish, get, and list builds (depot.build.v1.BuildService).
 - [Depot ProjectService API](https://apis.io/apis/depot-dev/depot-dev-projectservice-api/) — Manage Depot projects and project tokens (depot.core.v1.ProjectService).
+- [Depot CI API](https://apis.io/apis/depot-dev/depot-dev-ci-api/) — CI API providing run execution and management for Depot CI.
 
 ### Published properties
 
@@ -88,7 +89,32 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Depot Dev Agentic Access](https://apis.io/agentic-access/depot-dev/depot-dev-agentic-access/)
+- [Depot Agentic Access](https://apis.io/agentic-access/depot-dev/depot-dev-agentic-access/)
+
+#### JSON Schema (14)
+
+The data models the API reads and writes.
+
+- [Build](https://apis.io/schemas/depot-dev/depot-dev-build/)
+- [CreateBuildRequest](https://apis.io/schemas/depot-dev/depot-dev-create-build-request/)
+- [CreateBuildResponse](https://apis.io/schemas/depot-dev/depot-dev-create-build-response/)
+- [CreateProjectRequest](https://apis.io/schemas/depot-dev/depot-dev-create-project-request/)
+- [CreateProjectTokenRequest](https://apis.io/schemas/depot-dev/depot-dev-create-project-token-request/)
+- [CreateProjectTokenResponse](https://apis.io/schemas/depot-dev/depot-dev-create-project-token-response/)
+- [DeleteProjectTokenRequest](https://apis.io/schemas/depot-dev/depot-dev-delete-project-token-request/)
+- [FinishBuildRequest](https://apis.io/schemas/depot-dev/depot-dev-finish-build-request/)
+- [GetEndpointRequest](https://apis.io/schemas/depot-dev/depot-dev-get-endpoint-request/)
+- [GetEndpointResponse](https://apis.io/schemas/depot-dev/depot-dev-get-endpoint-response/)
+- [ListBuildsResponse](https://apis.io/schemas/depot-dev/depot-dev-list-builds-response/)
+- [ListProjectTokensResponse](https://apis.io/schemas/depot-dev/depot-dev-list-project-tokens-response/)
+- [ProjectIdRequest](https://apis.io/schemas/depot-dev/depot-dev-project-id-request/)
+- [UpdateProjectRequest](https://apis.io/schemas/depot-dev/depot-dev-update-project-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Depot Dev Context](https://apis.io/jsonld/depot-dev/depot-dev-context/)
 
 #### Collections (4)
 
@@ -99,30 +125,37 @@ Postman and Open Collection request collections.
 - [Depot BuildKitService BuildService API](https://apis.io/collections/depot-dev/open-depot-dev-buildservice-api/)
 - [Depot BuildKitService ProjectService API](https://apis.io/collections/depot-dev/open-depot-dev-projectservice-api/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Depot API Rules](https://apis.io/rules/depot-dev/depot-dev-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Depot Dev Authentication](https://apis.io/security/depot-dev/depot-dev-authentication/)
-- [Depot Dev Domain Security](https://apis.io/security/depot-dev/depot-dev-domain-security/)
+- [Depot Authentication](https://apis.io/security/depot-dev/depot-dev-authentication/)
+- [Depot Domain Security](https://apis.io/security/depot-dev/depot-dev-domain-security/)
+- [Depot Vulnerability Disclosure](https://apis.io/security/depot-dev/depot-dev-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Depot Dev Plans Pricing](https://apis.io/plans/depot-dev/depot-dev-plans-pricing/)
+- [Depot Plans Pricing](https://apis.io/plans/depot-dev/depot-dev-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Depot Dev Rate Limits](https://apis.io/rate-limits/depot-dev/depot-dev-rate-limits/)
+- [Depot Rate Limits](https://apis.io/rate-limits/depot-dev/depot-dev-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Depot Dev Finops](https://apis.io/finops/depot-dev/depot-dev-finops/)
+- [Depot Finops](https://apis.io/finops/depot-dev/depot-dev-finops/)
 
 ## Where to find this API
 
@@ -130,23 +163,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://depot.dev/)
 - [Documentation](https://depot.dev/docs)
+- [Getting started](https://depot.dev/docs/ci/quickstart)
+- [Pricing](https://depot.dev/pricing)
+- [Sign up](https://depot.dev/sign-up)
+- [Support](https://depot.dev/help)
+- [Changelog](https://depot.dev/changelog)
 - [Blog](https://depot.dev/rss.xml)
+- [Security](https://depot.dev/security)
+- [Terms of service](https://depot.dev/terms-of-service)
+- [Privacy policy](https://depot.dev/privacy-policy)
 - [GitHub](https://github.com/depot)
+- [Status](https://status.depot.dev)
 
 ## API Evangelist rating
 
-**Kin Score 25.8** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 44.1 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 73.2 |
+| Contract quality | 48.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 22.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -157,20 +199,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/depot-dev/](https://apis.io/providers/depot-dev/).
 
