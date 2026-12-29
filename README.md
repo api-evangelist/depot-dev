@@ -177,7 +177,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.3** — thin · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 29.7** — thin · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
@@ -185,10 +185,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 48.9 |
 | Contract governance | 13.6 |
 | Operational transparency | 11.9 |
-| Developer ergonomics | 32.1 |
+| Developer ergonomics | 37.7 |
 | Access clarity | 6.4 |
 
-**Agent readiness 22.7** — agent-aware
+**Agent readiness 25.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -202,7 +202,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | verified |
 | Well Known Catalog | — |
 | Consent Identity | signal |
 | Agent Card | — |
@@ -218,8 +218,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/depot-dev/](https://apis.io/providers/depot-dev/).
 
